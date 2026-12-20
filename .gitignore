@@ -1,0 +1,8 @@
+# build & data
+/bin/
+/data/
+.env
+
+# IDE / OS
+.idea/
+.DS_Store

@@ -1,0 +1,19 @@
+[Unit]
+Description=Prayer Reminder — jadwal sholat harian via email
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=prayer
+Group=prayer
+WorkingDirectory=/opt/prayer-reminder
+EnvironmentFile=/opt/prayer-reminder/.env
+ExecStart=/opt/prayer-reminder/bin/remind
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
